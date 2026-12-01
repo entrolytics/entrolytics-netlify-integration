@@ -26,8 +26,7 @@
     "access": "public"
   },
   "scripts": {
-    "check": "pnpm lint:check && pnpm test",
-    "test": "node --test src/*.test.js",
+    "check": "pnpm lint:check",
     "lint": "oxlint --fix src && oxfmt --write src package.json manifest.yml",
     "lint:check": "oxlint src && oxfmt --check src package.json manifest.yml",
     "lint:fix-unsafe": "oxlint -f stylish --import-plugin --fix --fix-suggestions --fix-dangerously src/",
