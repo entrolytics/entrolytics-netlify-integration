@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@netlify/build": "^37.8.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0"
   },
   "engines": {
