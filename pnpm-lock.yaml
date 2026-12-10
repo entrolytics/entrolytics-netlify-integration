@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@entrolytics/shared':
-        specifier: ^3.2.2
-        version: 3.2.2
+        specifier: ^3.2.4
+        version: 3.2.4
     devDependencies:
       '@netlify/build':
         specifier: ^37.10.2
@@ -248,8 +248,8 @@ packages:
     resolution: {integrity: sha512-v6oD9Ukp+N7V4n6p5I/+mM5fIohSfkrDSGlFm5w/pYmchvbk+sMIHsLxrFJ5Lnujewj1BzWL0K84d88lwZAMQA==}
     engines: {node: '>=18'}
 
-  '@entrolytics/shared@3.2.2':
-    resolution: {integrity: sha512-+V0EgIAuIaMLnjU6LHuu7fJuGX0M/Q/BaGhfF72BRQBnpon7+/1bXVFMhscqgX9WXre9Vh9dbvEBG84A98VLJA==}
+  '@entrolytics/shared@3.2.4':
+    resolution: {integrity: sha512-7+Arx59Mvl1g1eVr/cUGFLX5z93EXE2pN0NogDjuAGOEDGGx4D30O7QvhZYFRbY5jCZy9R+D6SM4pDO7OEgogQ==}
 
   '@envelop/instrumentation@1.0.1':
     resolution: {integrity: sha512-FuexE2qd3Yc1Kh1DjTliwGxb9kyyv4ySBNnfJOxnQasVmGdcqX6AkkO5sIMxLWFRftp8PErOcIn2dQW/1RwytQ==}
@@ -2759,7 +2759,7 @@ snapshots:
       gonzales-pe: 4.3.0
       node-source-walk: 7.0.2
 
-  '@entrolytics/shared@3.2.2': {}
+  '@entrolytics/shared@3.2.4': {}
 
   '@envelop/instrumentation@1.0.1':
     dependencies:

@@ -33,7 +33,7 @@
     "format": "oxfmt --write src package.json manifest.yml"
   },
   "dependencies": {
-    "@entrolytics/shared": "^3.2.2"
+    "@entrolytics/shared": "^3.2.4"
   },
   "devDependencies": {
     "@netlify/build": "^37.10.2",
