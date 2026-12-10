@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [3.0.5] - 2026-12-10
+
 ### Changed
 
 - Dependencies updated to their latest releases; built and released with pnpm 12.29.0.
@@ -38,7 +40,8 @@
   `visitorIdScope: "persistent"`: the id is always the one in the year-long `entrolytics_vid`
   cookie or, on a first visit, the one the response writes into it.
 
-[Unreleased]: https://github.com/entrolytics/entrolytics-netlify-integration/compare/v3.0.4...HEAD
+[Unreleased]: https://github.com/entrolytics/entrolytics-netlify-integration/compare/v3.0.5...HEAD
+[3.0.5]: https://github.com/entrolytics/entrolytics-netlify-integration/compare/v3.0.4...v3.0.5
 [3.0.4]: https://github.com/entrolytics/entrolytics-netlify-integration/compare/v3.0.3...v3.0.4
 [3.0.3]: https://github.com/entrolytics/entrolytics-netlify-integration/compare/v3.0.2...v3.0.3
 [3.0.2]: https://github.com/entrolytics/entrolytics-netlify-integration/releases/tag/v3.0.2
