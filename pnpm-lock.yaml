@@ -191,7 +191,7 @@ importers:
     devDependencies:
       '@netlify/build':
         specifier: ^37.10.2
-        version: 37.10.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)
+        version: 37.11.0(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)
       oxfmt:
         specifier: ^0.82.0
         version: 0.82.0
@@ -535,8 +535,8 @@ packages:
     resolution: {integrity: sha512-axYMxZHvQ6q1CytgTHKxKr9q1W0nCyH5DEDvtIuyPGwG6MHPOeVpcsIkisZn0Hb85Wl+ePsqTM683aCVr6UZOQ==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/build@37.10.2':
-    resolution: {integrity: sha512-OQwPwlpKQGw/MKfi+aKG0e9t+1waTcoDv1Uq0qX10g3NELpJ0pQY30miXL12F9teGFgC8buoAyMalVQR4CKAww==}
+  '@netlify/build@37.11.0':
+    resolution: {integrity: sha512-E5s94TS22PGdTkKKOkMNzx7Rwf+y73GYvMOBBi9j7FUR21S4HjmRrnSR4ya8piiEGehia9lzbumTO6+r8VKTlg==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
@@ -550,8 +550,8 @@ packages:
     resolution: {integrity: sha512-BBeulx1S6LNAySXqbzKb6Q29QcSKibM+SWaLKuVgTJHf8OR2ZjTxa9HS0UI7Yut+/BMLZ+VeCN3n9LNXKBwrqw==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/config@25.8.1':
-    resolution: {integrity: sha512-7WoWS5SGO8etrOXxe4QXiTx8+NAWfIXTqw+ShlbgaxSv+DlNctNQAUV0RpATRvdEAZOkQuusrmMxggJ/A210Wg==}
+  '@netlify/config@25.9.0':
+    resolution: {integrity: sha512-xSkkYlyjwSVNxkxlvRtG1MXiZSV/c6g+goSbp5rQBTtB5eYXlaz6GXlTft2UXlVfZ783MZ+RlK9IRPSLEaYojg==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -563,8 +563,8 @@ packages:
     resolution: {integrity: sha512-9o7WJS+bDYfuGnKHuRIfzoT4nbf+0rJuFv/P4OtiYx1pWfgVGVHo1ht7eYUngz82swtNZ8mzIpRoTO5U1so9FA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/functions-utils@7.1.23':
-    resolution: {integrity: sha512-1EEJnOtKP7bwD0xdawdu2fwcA/1Zg9GOMofTfLaeUGajZzlhWhQKVMb/OjgJY4ocA1WAKiSSM8tajbABWWSHQw==}
+  '@netlify/functions-utils@7.1.24':
+    resolution: {integrity: sha512-C9JWVIxoATQQa88KaGjBYhe1xuD/runHbcSdEsJfb0zzXARsY54SeuMRaMYqnmjqPG1n/7zc4OBhXUIxFGi/sQ==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/git-utils@7.1.1':
@@ -613,8 +613,8 @@ packages:
     resolution: {integrity: sha512-8/g0Pt6y6wXj5Ia5eeYLiXhRfWeqZXGXpGFeCiiQdUOem+FPtXdA4+YdGxqzWc7D0AvptKSO01KGeeVWHSu8Kg==}
     engines: {node: ^18.14.0 || >=20}
 
-  '@netlify/zip-it-and-ship-it@16.7.0':
-    resolution: {integrity: sha512-TrVxHhCMj03z2kCOOUin2ILdK8ADdvt+7W4cpvOh/Ib0pssWKPrWXxLJQCpExKIpYhheK0iE6MOvDyCuz/GQdw==}
+  '@netlify/zip-it-and-ship-it@16.8.0':
+    resolution: {integrity: sha512-JRXjX3WvZE5r0/O++ZdndOKEEr3B/aOT15fymcbU8k63n7LGxd8McRk2+2zAMqQfMCyKl257DdJ3WjXfGkUaYA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -2945,19 +2945,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@netlify/build@37.10.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)':
+  '@netlify/build@37.11.0(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)':
     dependencies:
       '@bugsnag/js': 9.1.0
       '@netlify/blobs': 11.1.13(supports-color@11.0.0)
       '@netlify/cache-utils': 7.1.3
-      '@netlify/config': 25.8.1
+      '@netlify/config': 25.9.0
       '@netlify/edge-bundler': 16.2.0
-      '@netlify/functions-utils': 7.1.23(bare-buffer@3.7.4)(supports-color@11.0.0)
+      '@netlify/functions-utils': 7.1.24(bare-buffer@3.7.4)(supports-color@11.0.0)
       '@netlify/git-utils': 7.1.1
       '@netlify/opentelemetry-utils': 4.0.1(@opentelemetry/api@1.9.1)
       '@netlify/plugins-list': 6.81.16
       '@netlify/run-utils': 7.1.0
-      '@netlify/zip-it-and-ship-it': 16.7.0(bare-buffer@3.7.4)(supports-color@11.0.0)
+      '@netlify/zip-it-and-ship-it': 16.8.0(bare-buffer@3.7.4)(supports-color@11.0.0)
       '@opentelemetry/api': 1.9.1
       '@sindresorhus/slugify': 2.2.1
       ansis: 4.5.0
@@ -3005,7 +3005,7 @@ snapshots:
     dependencies:
       junk: 4.0.1
 
-  '@netlify/config@25.8.1':
+  '@netlify/config@25.9.0':
     dependencies:
       '@netlify/api': 15.1.7
       '@netlify/headers-parser': 10.1.1
@@ -3059,9 +3059,9 @@ snapshots:
       tar: 7.5.24
       urlpattern-polyfill: 8.0.2
 
-  '@netlify/functions-utils@7.1.23(bare-buffer@3.7.4)(supports-color@11.0.0)':
+  '@netlify/functions-utils@7.1.24(bare-buffer@3.7.4)(supports-color@11.0.0)':
     dependencies:
-      '@netlify/zip-it-and-ship-it': 16.7.0(bare-buffer@3.7.4)(supports-color@11.0.0)
+      '@netlify/zip-it-and-ship-it': 16.8.0(bare-buffer@3.7.4)(supports-color@11.0.0)
       junk: 4.0.1
     transitivePeerDependencies:
       - '@typescript/native'
@@ -3118,7 +3118,7 @@ snapshots:
 
   '@netlify/types@2.8.0': {}
 
-  '@netlify/zip-it-and-ship-it@16.7.0(bare-buffer@3.7.4)(supports-color@11.0.0)':
+  '@netlify/zip-it-and-ship-it@16.8.0(bare-buffer@3.7.4)(supports-color@11.0.0)':
     dependencies:
       '@babel/parser': 7.29.18
       '@babel/types': 7.29.18
